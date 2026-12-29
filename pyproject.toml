@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clone-trap"
+version = "0.3.0"
+description = "Make AI cloning of your own app slower and more expensive with reversible decoys"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+clone-trap = "clonetrap.cli:main"
+
+[tool.setuptools]
+packages = ["clonetrap"]
+py-modules = ["clone_trap", "mcp_server"]
+
+[tool.pytest.ini_options]
+testpaths = ["test_clone_trap.py", "tests"]
